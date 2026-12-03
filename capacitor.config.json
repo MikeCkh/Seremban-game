@@ -1,0 +1,10 @@
+{
+  "appId": "com.serembantales.game",
+  "appName": "Seremban Tales",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#18221b",
+    "allowMixedContent": false
+  }
+}

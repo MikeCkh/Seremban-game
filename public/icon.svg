@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#18221B"/>
+  <rect x="32" y="32" width="448" height="448" rx="72" fill="#203025" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="8"/>
+  <!-- Minangkabau Bumbung Panjang Roof -->
+  <path d="M72 214C138 214 192 162 256 106C320 162 374 214 440 214C406 254 358 278 256 278C154 278 106 254 72 214Z" fill="#B91C1C" stroke="#FBBF24" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Heritage Pavilion Body -->
+  <rect x="132" y="278" width="248" height="118" rx="10" fill="#78350F" stroke="#F59E0B" stroke-width="10"/>
+  <!-- Golden Doorway -->
+  <rect x="220" y="312" width="72" height="84" rx="6" fill="#FDE68A"/>
+  <!-- Royal Gold Crest -->
+  <circle cx="256" cy="198" r="24" fill="#FBBF24"/>
+  <!-- Taman Tasik Emerald Ribbon -->
+  <path d="M96 420H416" stroke="#10B981" stroke-width="18" stroke-linecap="round"/>
+</svg>
